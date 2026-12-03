@@ -15,6 +15,11 @@ My advisor and co-advisor were [Assoc. Prof. Dr. Sarana Nutanong](https://schola
 
 During my Ph.D., I was an intern at Amazon, Cambridge, GBR (2022-2023). I was working with Weiwei Cheng (mentor), [Christos Christodoulopoulos](https://scholar.google.com/citations?user=oZORQtwAAAAJ&hl=en), [Amir Saffari](https://scholar.google.co.uk/citations?user=QJX4mnQAAAAJ&hl=en), [Jens Lehmann](https://scholar.google.com/citations?user=sEaQ5rgAAAAJ&hl=th&oi=ao), and Daniele Masato (PM). I also was a part of [the WangchanX project](https://www.wangchan.ai/home) as a Subject Matter Expert (SME) from 2019-2024. Our team developed two Thai large language models: [WangchanGLM](https://github.com/PyThaiNLP/WangChanGLM) (based on XGLM) and [WangchanLion](https://huggingface.co/airesearch/WangchanLion7B) (based on SeaLION). Moreover, we released a [WangchanX toolkit](https://github.com/vistec-AI/WangchanX) for fine-tuning Thai LLMs. Our team also released the [largest Thai instruction dataset](https://huggingface.co/datasets/airesearch/WangchanThaiInstruct) in 2024-25.  
 
+Awards
+======
+- Best Theme Paper at NAACL'25: [WorldCuisines](https://worldcuisines.github.io/), [site](https://2025.naacl.org/blog/best-papers/)
+- Best Resource Paper at AACL'25: [SEA-LION](https://aclanthology.org/2025.ijcnlp-long.30/), [site](https://2025.aaclnet.org/program/best_papers/)
+
 My research topics
 ======
 - Word segmentation: [SEFR_CUT](https://www.aclweb.org/anthology/2020.emnlp-main.315/), [OSKut](https://aclanthology.org/2021.findings-acl.86.pdf)
@@ -33,24 +38,27 @@ Contact and Collaboration
 
 News (2026)
 ======
-1. 3 papers got accepted at AACL'26: [DuDi](https://arxiv.org/pdf/2606.04694), [SEA-NLI](https://arxiv.org/pdf/2606.03284), [GG-EZ](https://arxiv.org/pdf/2604.11490)
-2. 1 paper got accepted at EMNLP'26: [SEA-LION Embedding](https://arxiv.org/pdf/2606.03027)
-3. 3 papers got accepted at ACL'26: [SEA-Guard](https://arxiv.org/abs/2602.01618), [SEA-SafeguardBench](https://arxiv.org/pdf/2512.05501), and [SEA-BED](https://arxiv.org/pdf/2508.12243). 
-4. I just released SOTA embedding for SEA called [SEA-LION Embedding](https://huggingface.co/collections/aisingapore/sea-lion-modernbert-and-embedding). It outperforms E5-large and Qwen-Embedding in SEA languages.
-5. I will organize [WiNLP](https://winlp-workshop.github.io/) at EMNLP'26 in Budapest, Hungary. 
-6. [BURMESE-SAN](https://arxiv.org/pdf/2602.18788) got accepted at LREC 2026. 
+1. I will organize [WiNLP](https://winlp-workshop.github.io/) at EMNLP'27! 
+2. My tutorial got accepted at COLING'27 (Sovereign AI in low-resource NLP); see you in Macau! 
+3. 1 paper was accepted at ACCV'26: [SEA-CLIP-Tiny: Efficient Multilingual Text-Vision Embedding for Southeast Asian Languages](https://arxiv.org/pdf/2609.30739)
+4. 3 papers were accepted at AACL'26: [DuDi](https://arxiv.org/pdf/2606.04694), [SEA-NLI](https://arxiv.org/pdf/2606.03284), [GG-EZ](https://arxiv.org/pdf/2604.11490)
+5. 1 paper was accepted at EMNLP'26: [SEA-LION Embedding](https://arxiv.org/pdf/2606.03027)
+6. 3 papers were accepted at ACL'26: [SEA-Guard](https://arxiv.org/abs/2602.01618), [SEA-SafeguardBench](https://arxiv.org/pdf/2512.05501), and [SEA-BED](https://arxiv.org/pdf/2508.12243). 
+7. I just released a SOTA embedding for SEA called [SEA-LION Embedding](https://huggingface.co/collections/aisingapore/sea-lion-modernbert-and-embedding). It outperforms E5-large and Qwen-Embedding in SEA languages.
+8. I will organize [WiNLP](https://winlp-workshop.github.io/) at EMNLP'26 in Budapest, Hungary. 
+9. [BURMESE-SAN](https://arxiv.org/pdf/2602.18788) got accepted at LREC 2026. 
 
 News (20XX-2025)
 ======
 1. [SEA-LION](https://arxiv.org/abs/2504.05747) got accepted to the AACL Main Conference, and it won the Best Resource Award! That made me win 2 *CL awards in a single year!!
-2. 1 paper got accepted to the EMNLP Main Conference (co-first author): [WangchanThaiInstruction](https://arxiv.org/pdf/2508.15239).
-3. 5 papers got accepted at ACL, where 2 main, 2 findings, and 1 LLMSEC@ACL.
-4. I just got prompted to be a Research Fellow at AI Singapore. I will mainly focus on research in LLMs and NLP.
-5. WorldCuisines receives Best Theme Paper Award at NAACL'25!  
-6. I just got promoted to be an invited researcher at Chulalongkorn, where I got funded to do research and publish at top-tier conferences and journals.
-2. 7 papers accepted at EMNLP'24 (3 main, 2 finding, 2 workshops)!!! 
+2. 1 paper was accepted to the EMNLP Main Conference (co-first author): [WangchanThaiInstruction](https://arxiv.org/pdf/2508.15239).
+3. 5 papers were accepted at ACL, where 2 were main papers, 2 were findings, and 1 was LLMSEC@ACL.
+4. I just got promoted to Research Fellow at AI Singapore. I will mainly focus on research in LLMs and NLP.
+5. WorldCuisines received the Best Theme Paper Award at NAACL'25!  
+6. I just got promoted to an invited researcher at Chulalongkorn, where I got funded to do research and publish at top-tier conferences and journals.
+2. 7 papers accepted at EMNLP'24 (3 main, 2 findings, 2 workshops)!!! 
 3. 4 papers accepted at ACL'24 (2 Findings, 1 SRW, 1 workshop).
-2. My intern project at Amazon, [mReFinED](https://aclanthology.org/2023.findings-emnlp.1007/), has been published at EMNLP 2023 (finding)! 
+2. My intern project at Amazon, [mReFinED](https://aclanthology.org/2023.findings-emnlp.1007/), has been published at EMNLP 2023 (Findings)! 
 3. My latest sentence embedding paper, [SCT](https://github.com/mrpeerat/SCT), was accepted at TACL 2023. 
 4. [ConGen](https://github.com/KornWtp/ConGen) accepted at Finding of EMNLP 2022.
 5. In Fall 2022, I will intern at [Amazon](https://www.amazon.jobs/en/landing_pages/cambridge?base_query=&loc_query=&job_count=10&result_limit=10&sort=relevant&location%5B%5D=cambridge-uk&cache), Cambridge, GBR.
